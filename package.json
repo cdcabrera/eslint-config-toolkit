@@ -83,8 +83,8 @@
   },
   "devDependencies": {
     "changelog-light": "^4.0.3",
-    "cspell": "^10.0.1",
-    "eslint": "^10.15.0",
+    "cspell": "^10.7.0",
+    "eslint": "^10.16.0",
     "jest": "^30.5.2",
     "nodemon": "^3.1.14",
     "typescript": "^6.0.3"
